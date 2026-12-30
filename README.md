@@ -49,7 +49,7 @@ FeeFlow/
 ├── app/
 │   ├── app.py                      # Web app backend (Flask/Streamlit)
 │   └── predict.py                  # Standalone prediction script
-└── README.md                       # Project documentation
+└── README.md                       # Project documentatio
 ```
 
 ## 🧪 Technologies Used
